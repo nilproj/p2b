@@ -176,6 +176,8 @@ func (f Field) Tags() string {
 		case map[string]any:
 			if v["name"] == "autoincrement" {
 				tags = append(tags, "autoincrement")
+			} else {
+				tags = append(tags, "nullzero")
 			}
 		default:
 			tags = append(tags, "nullzero")
