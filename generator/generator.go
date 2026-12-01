@@ -204,6 +204,7 @@ func (t FieldType) String() string {
 
 var p2bTypes = map[string]string{
 	"Int":      "int32",
+	"Float":    "float64",
 	"String":   "string",
 	"Decimal":  "float64",
 	"DateTime": "time.Time",
